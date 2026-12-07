@@ -6,7 +6,7 @@ import (
 	"io"
 	"reflect"
 
-	fs "github.com/ungerik/go-fs"
+	fs "unger.software/go-fs"
 
 	"github.com/domonda/go-errs"
 )

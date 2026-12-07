@@ -6,7 +6,7 @@ import (
 	"reflect"
 
 	"github.com/domonda/go-types/strfmt"
-	fs "github.com/ungerik/go-fs"
+	fs "unger.software/go-fs"
 )
 
 // TextFormatRenderer has to be implemented for a format

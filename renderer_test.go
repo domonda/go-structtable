@@ -10,8 +10,8 @@ import (
 	"github.com/domonda/go-types/strfmt"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	fs "github.com/ungerik/go-fs"
-	"github.com/ungerik/go-fs/fstest"
+	fs "unger.software/go-fs"
+	"unger.software/go-fs/fstest"
 
 	structtable "github.com/domonda/go-structtable"
 	"github.com/domonda/go-structtable/csv"
