@@ -8,7 +8,7 @@ import (
 	"reflect"
 	"strings"
 
-	"github.com/ungerik/go-fs"
+	"unger.software/go-fs"
 
 	"github.com/domonda/go-types/strfmt"
 )

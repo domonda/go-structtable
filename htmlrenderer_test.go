@@ -9,7 +9,7 @@ import (
 	"github.com/domonda/go-types/strfmt"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	fs "github.com/ungerik/go-fs"
+	fs "unger.software/go-fs"
 
 	structtable "github.com/domonda/go-structtable"
 	"github.com/domonda/go-structtable/htmltable"

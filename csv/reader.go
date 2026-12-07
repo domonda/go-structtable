@@ -5,7 +5,7 @@ import (
 	"io"
 	"reflect"
 
-	"github.com/ungerik/go-fs"
+	"unger.software/go-fs"
 
 	"github.com/domonda/go-errs"
 	"github.com/domonda/go-types/strfmt"

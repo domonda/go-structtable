@@ -7,7 +7,7 @@ import (
 	"reflect"
 
 	xlsx "github.com/tealeg/xlsx/v3"
-	fs "github.com/ungerik/go-fs"
+	fs "unger.software/go-fs"
 
 	"github.com/domonda/go-errs"
 )

@@ -11,6 +11,18 @@ headings here leave out its `v` prefix.
 > [`github.com/domonda/go-retable`](https://github.com/domonda/go-retable).
 > Entries here are fixes for consumers still on `go-structtable`.
 
+## [0.2.0] - 2026-12-07
+
+### Changed
+
+- **Breaking:** go-structtable uses go-fs under its new module path
+  `unger.software/go-fs` `v1.0.0` instead of `github.com/ungerik/go-fs`
+  `v1.0.0-rc.8`. The code is the same, but Go treats `fs.File` and
+  `fs.FileReader` from the two paths as different types. They are arguments of
+  `csv.ParseFileDetectFormat`, `csv.ParseFileWithFormat`, `csv.NewReaderFromFile`,
+  `excel.NewReader`, `RenderFile` and the renderers' `WriteResultFile`, so
+  callers have to change their go-fs imports to `unger.software/go-fs` too.
+
 ## [0.1.0] - 2026-11-16
 
 The first tagged release. Earlier commits were only available as Go
