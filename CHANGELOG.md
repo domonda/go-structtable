@@ -17,11 +17,21 @@ headings here leave out its `v` prefix.
 
 - **Breaking:** go-structtable uses go-fs under its new module path
   `unger.software/go-fs` `v1.0.0` instead of `github.com/ungerik/go-fs`
-  `v1.0.0-rc.8`. The code is the same, but Go treats `fs.File` and
-  `fs.FileReader` from the two paths as different types. They are arguments of
+  `v1.0.0-rc.8`. Go treats `fs.File`, `fs.FileReader` and `fs.Permissions`
+  from the two paths as different types. They are arguments of
   `csv.ParseFileDetectFormat`, `csv.ParseFileWithFormat`, `csv.NewReaderFromFile`,
   `excel.NewReader`, `RenderFile` and the renderers' `WriteResultFile`, so
   callers have to change their go-fs imports to `unger.software/go-fs` too.
+  `WriteResultFile(file fs.File, perm ...fs.Permissions)` is also a method of
+  the `Renderer` interface: your own `Renderer` implementations have to switch
+  their go-fs import as well, or they no longer satisfy the interface.
+- Besides the module path, go-fs v1.0.0 brings changes of its own since
+  v1.0.0-rc.8, listed in its
+  [1.0.0 changelog](https://github.com/ungerik/go-fs/blob/v1.0.0/CHANGELOG.md):
+  among them, copying or moving a directory into itself through another
+  spelling of its path (case or Unicode normalization) now returns an error
+  instead of copying, and smbfs reports Windows junctions as irregular files
+  instead of symbolic links.
 
 ## [0.1.0] - 2026-11-16
 
