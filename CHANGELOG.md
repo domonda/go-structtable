@@ -11,7 +11,7 @@ headings here leave out its `v` prefix.
 > [`github.com/domonda/go-retable`](https://github.com/domonda/go-retable).
 > Entries here are fixes for consumers still on `go-structtable`.
 
-## [0.2.0] - 2026-12-07
+## [0.1.1] - 2026-12-07
 
 ### Changed
 
