@@ -3,7 +3,7 @@ module github.com/domonda/go-structtable
 go 1.26.0
 
 require (
-	github.com/domonda/go-errs v1.3.1
+	github.com/domonda/go-errs v1.3.2
 	github.com/domonda/go-types v1.0.0-beta.2
 	github.com/stretchr/testify v1.12.1
 	github.com/tealeg/xlsx/v3 v3.3.13
@@ -21,7 +21,7 @@ require (
 	github.com/invopop/jsonschema v0.14.0 // indirect
 	github.com/kr/pretty v0.3.1 // indirect
 	github.com/kr/text v0.2.0 // indirect
-	github.com/pb33f/go-yaml v0.1.1 // indirect
+	github.com/pb33f/go-yaml v0.2.0 // indirect
 	github.com/pb33f/ordered-map/v2 v2.3.2 // indirect
 	github.com/peterbourgon/diskv/v3 v3.0.1 // indirect
 	github.com/pkg/xattr v0.4.12 // indirect

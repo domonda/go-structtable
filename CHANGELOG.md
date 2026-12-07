@@ -32,6 +32,8 @@ headings here leave out its `v` prefix.
   spelling of its path (case or Unicode normalization) now returns an error
   instead of copying, and smbfs reports Windows junctions as irregular files
   instead of symbolic links.
+- Dependency updates that keep Go 1.26.0: `github.com/domonda/go-errs`
+  v1.3.2 and the indirect `github.com/pb33f/go-yaml` v0.2.0.
 
 ## [0.1.0] - 2026-11-16
 
